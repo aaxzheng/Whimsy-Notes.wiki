@@ -3,7 +3,7 @@ Welcome to the Whimsy-Notes wiki!
 
 # Whimsy Notes Design Documents
 
-Whimsy Notes Live !not yet implemented!
+Whimsy Notes Live       **!not yet implemented!**
 * [MVP List](https://github.com/aaxzheng/Whimsy-Notes/wiki/MVP-List)
 * [Schema](https://github.com/aaxzheng/Whimsy-Notes/wiki/Schema)
 * [Sample State](https://github.com/aaxzheng/Whimsy-Notes/wiki/Sample-State)
