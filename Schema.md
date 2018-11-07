@@ -43,7 +43,7 @@
 | updated_at  	| datetime  	| not null                       	|
 * user_id references the user
 * tag is the name of the tag
-## `tagged_notes`
+## `note_tags`
 | column name 	| data type 	| details                        	|
 |------------:	|----------:	|--------------------------------	|
 |          id 	|   integer 	| not null, primary key          	|
