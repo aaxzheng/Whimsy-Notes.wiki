@@ -19,7 +19,7 @@
       },
       3: {
         id: 3,
-        body: "Double check my front-end code!",
+        body: "Double check my proposal!",
         user_id: 2,
         notebook_id: 2
       }
