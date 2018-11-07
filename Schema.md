@@ -18,12 +18,10 @@
 | id          	| integer   	| not null, primary key          	|
 | body        	| string    	| not null                       	|
 | user_id     	| integer   	| not null, indexed, foreign key 	|
-| tag_id      	| integer   	| indexed, foreign key 	                |
 | notebook_id 	| integer   	| not null, indexed, foreign key 	|
 | created_at  	| datetime  	| not null                       	|
 | updated_at  	| datetime  	| not null                       	|
 * user_id references the user
-* tag_id references any tags that are added to the notes
 * notebook_id references the notebook that the note belongs to.
 ## `notebooks`
 | column name 	| data type 	| details                        	|
@@ -45,3 +43,11 @@
 | updated_at  	| datetime  	| not null                       	|
 * user_id references the user
 * tag is the name of the tag
+## `tagged_notes`
+| column name 	| data type 	| details                        	|
+|------------:	|----------:	|--------------------------------	|
+|          id 	|   integer 	| not null, primary key          	|
+|     note_id 	|   integer 	| not null, indexed, foreign key 	|
+|      tag_id 	|   integer 	| not null, indexed, foreign key 	|
+* This is a join table that connects tags and notes in a many to many relationship
+* note_id belongs to a note and tag_id belongs to a tag
