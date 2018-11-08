@@ -81,6 +81,14 @@
       tag_id: 3
     }
   }
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"]
+  },
+  session: { currentUserId: 1 }
+
 }
  
 ```
