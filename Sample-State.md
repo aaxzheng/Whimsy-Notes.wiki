@@ -53,7 +53,12 @@
       user_id: 1
     },
     2: {
-      id: 2, 
+      id: 2,
+      tag: "whimsical", 
+      user_id: 1
+    },
+    3: {
+      id: 3, 
       tag: "coding",
       user_id: 2
     }
@@ -68,8 +73,12 @@
       tag_id: 1
     },
     3: {
-      note_id: 3,
+      note_id: 2,
       tag_id: 2
+    }
+    4: {
+      note_id: 3,
+      tag_id: 3
     }
   }
 }
