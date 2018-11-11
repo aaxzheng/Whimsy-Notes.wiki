@@ -26,7 +26,5 @@
 * `PATCH /api/tags/:id` - Edit a tag name
 * `DELETE /api/tags/:id` - Deletes a tag
  
-As I currently see, there is no way to edit or fully remove a tag in the latest version Evernote. The action of changing a tag is simply to create a new one and empty tags still show up in the Tag index. The older version of Evernote, however, has an edit and remove button next to each tag in the Tag index.
-
-
+As I currently see, there is no way to edit or fully remove a tag in the latest version Evernote. The action of changing a tag is simply to create a new one and empty tags still show up in the Tag index. The older version of Evernote, however, has an edit and remove button next to each tag in the Tag index, so I have left the PATCH and DELETE routes here.
 
